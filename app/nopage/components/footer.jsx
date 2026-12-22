@@ -143,7 +143,14 @@ export default function LuxuryFooter() {
 
         <div className="mt-6 pt-4 border-t border-black/15 flex flex-col sm:flex-row items-center justify-between text-xs text-black/80 tracking-wider">
           <p>&copy; {new Date().getFullYear()} Pilantys Jewel. All rights reserved.</p>
-          <p className="mt-1 sm:mt-0 font-medium">Made by Pilantys</p>
+          <Link
+            href="https://pilantys.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-1 sm:mt-0 font-medium hover:underline"
+          >
+            Made by Pilantys
+          </Link>
         </div>
       </div>
     </footer>
